@@ -79,7 +79,7 @@ class MainActivity : ComponentActivity() {
                     LazyColumn {
                         items(artists){ artist ->
                             ArtistCard(artist = artist, onClick = {
-
+                                println(artist.name)
                             })
                         }
                     }
@@ -132,7 +132,9 @@ fun ArtistCardPreview() {
             lastSeenOnline = "3 minutes ago",
             image = R.drawable.ic_leonardo_da_vinci,
             art = R.drawable.ic_mona_lisa)
-        ArtistCard(artist = artist, onClick = {})
+        ArtistCard(artist = artist, onClick = {
+            // Handle click event here
+        })
 
     }
 }
